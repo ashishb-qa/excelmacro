@@ -1,4 +1,4 @@
-# School Inventory CRM
+# EduSync
 
 A beginner-friendly desktop app for a school or library office. It keeps:
 
@@ -16,13 +16,13 @@ A beginner-friendly desktop app for a school or library office. It keeps:
 On Windows, the app stores its data in:
 
 ```text
-%LOCALAPPDATA%\School Inventory CRM\school_inventory_crm.sqlite3
+%LOCALAPPDATA%\EduSync\school_inventory_crm.sqlite3
 ```
 
 Reports are generated in:
 
 ```text
-%LOCALAPPDATA%\School Inventory CRM\reports
+%LOCALAPPDATA%\EduSync\reports
 ```
 
 ## Build a Windows EXE
@@ -36,7 +36,7 @@ build_windows_exe.bat
 The first run installs PyInstaller. The generated app will appear under:
 
 ```text
-dist\School Inventory CRM
+dist\EduSync
 ```
 
 ## Daily Use
